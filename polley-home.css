@@ -6,3 +6,8 @@
 .home .intro h1{font-family:"Polley Bodoni",Georgia,serif;font-synthesis:none}
 .home .intro h1 em{font-weight:600;font-style:italic}
 .home .intro-art{background-image:url("assets/polley/home-laptop.webp");background-size:cover;background-position:center}
+
+/* Match the main service cards without moving the two links out of their own row. */
+.home .secondary-service-cards{grid-template-columns:repeat(2,minmax(0,1fr));max-width:calc((100% - clamp(1rem,2.6vw,2.5rem)) * 2 / 3 + clamp(1rem,2.6vw,2.5rem) / 3);margin:1.15rem auto 0}
+.home .secondary-service-cards .service-art{object-fit:cover}
+@media(max-width:39rem){.home .secondary-service-cards{grid-template-columns:minmax(0,1fr);max-width:none;margin-top:2rem}}
