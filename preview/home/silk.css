@@ -1,0 +1,8 @@
+.home .cta{isolation:isolate;position:relative;overflow:hidden;background:#22090f}
+.preview-silk{position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 52% 86%,#591823,#19060a 74%)}
+.preview-silk img{position:absolute;inset-block:0;width:38%;height:100%;object-fit:fill}
+.preview-silk img:first-child{left:0;mask-image:linear-gradient(90deg,#000 62%,transparent)}
+.preview-silk img:last-child{right:0;mask-image:linear-gradient(270deg,#000 62%,transparent)}
+.preview-note{margin:0;padding:.6rem 1rem;text-align:center;font:500 .8rem/1.5 system-ui,sans-serif;background:#f7eee9;color:#43131b}
+.preview-note a{color:inherit;text-decoration:underline}
+@media(max-width:39rem){.preview-silk img{width:32%}}
