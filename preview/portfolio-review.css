@@ -1,0 +1,97 @@
+
+@font-face{font-family:"Preview Bodoni";src:url("/fonts/polley/bodoni-moda.ttf") format("truetype");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Preview Bodoni";src:url("/fonts/polley/bodoni-moda-italic.ttf") format("truetype");font-weight:400 900;font-style:italic;font-display:swap}
+body.polley-review{--review-paper:#f6f0e7;--coffee:#2c201d;--wine:#60242e;--gold:#987642;--review-rule:#b49862;--review-display:"Preview Bodoni","Cormorant Garamond",Georgia,serif;--review-edit:Baskerville,"Baskerville Old Face","Libre Baskerville",Georgia,serif;--review-width:min(90rem,calc(100% - clamp(2rem,8vw,8rem)));background:var(--review-paper);color:var(--coffee)}
+.polley-review .skip{z-index:10}
+.polley-review .preview-note{position:relative;margin:0;text-align:center;padding:.42rem 1rem;border-block:1px solid #dcc9b0;background:#efe4d7;color:#60242e;font:.8rem/1.45 "DM Sans",sans-serif}
+.polley-review .preview-note a{color:inherit}
+.store-site-head{--nav-serif:Baskerville,"Baskerville Old Face","Libre Baskerville",Georgia,serif;background:#f7f1e9;color:var(--coffee)}
+.store-site-head .measure{width:min(90rem,calc(100% - clamp(2rem,8vw,8rem)));margin-inline:auto}
+.store-site-head .head-row{display:flex;gap:clamp(1rem,4vw,4rem);align-items:center;justify-content:space-between;min-height:6rem;padding-block:1rem}
+.store-site-head a{color:inherit}
+.store-site-head a:focus-visible,.store-site-head summary:focus-visible{outline:3px solid var(--wine);outline-offset:4px}
+.store-site-head .brand{font:600 clamp(1.9rem,3.2vw,3.5rem)/1.04 "Cormorant Garamond",Georgia,serif;text-decoration:none;white-space:nowrap}
+.store-site-head .brand small{display:block;font:500 clamp(.65rem,1.1vw,.83rem)/1.2 var(--nav-serif);letter-spacing:.26em;text-transform:uppercase;margin-top:.6rem}
+.store-site-head nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(.7rem,2.6vw,2.1rem);flex-wrap:wrap;font-family:var(--nav-serif)}
+.store-site-head nav a,.store-site-head nav summary{font-size:1rem;text-decoration:none;white-space:nowrap;cursor:pointer;display:block;padding:.35rem 0;border-bottom:1px solid transparent}
+.store-site-head nav a:hover,.store-site-head nav summary:hover,.store-site-head nav a[aria-current="page"]{border-color:var(--gold);color:var(--wine)}
+.store-site-head .services-nav{position:relative}.store-site-head summary{list-style:none}.store-site-head summary::-webkit-details-marker{display:none}
+.store-site-head summary::after{content:"";display:inline-block;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-.18em) rotate(45deg);width:.38em;height:.38em;margin-inline-start:.5em}
+.store-site-head .services-nav[open] summary::after{transform:rotate(225deg) translateY(-.05em)}
+.store-site-head .services-panel{z-index:3;position:absolute;inset-block-start:calc(100% + .25rem);inset-inline-start:0;background:#f7f1e9;border:1px solid #b49862;padding:.45rem 1rem;box-shadow:0 12px 24px #2c201d25;min-width:min(15rem,72vw)}
+.store-site-head .services-panel a{padding:.4rem 0;white-space:normal}
+.store-site-head .btn{margin:0;text-align:center;text-decoration:none;min-height:44px;align-content:center;white-space:normal;padding:.6rem clamp(.8rem,2vw,2.25rem);border:1px solid transparent;color:white;background:var(--wine);font-family:"DM Sans",system-ui,sans-serif}
+.store-site-head .btn:hover{background:#471621}
+@media(max-width:57rem){.store-site-head .head-row{flex-wrap:wrap;gap:.75rem 1.2rem}.store-site-head nav{order:3;width:100%;justify-content:flex-start}.store-site-head .head-row>.btn{margin-left:auto}}
+@media(max-width:39rem){.store-site-head .head-row{min-height:auto}}
+@media(max-width:22rem){.store-site-head .brand{white-space:normal}.store-site-head .head-row>.btn{margin-left:0}}
+
+.store-cta{position:relative;isolation:isolate;overflow:hidden;background:#22090f;color:white;text-align:center;padding:clamp(2.25rem,4vw,3.8rem) 1rem}
+.store-cta .eyebrow{margin:0;font:500 clamp(.72rem,1.25vw,.95rem)/1.55 Baskerville,Georgia,serif;letter-spacing:.18em}
+.store-cta h2{margin:.45rem 0 0;font-style:italic;font-weight:600;font-size:clamp(2.1rem,4.7vw,4.2rem)}
+.store-cta .btn-outline{margin-top:1rem;min-height:44px;padding:.6rem clamp(.8rem,2vw,2.25rem);align-content:center;border:1px solid #e9cb82;background:#681c26;color:white;text-transform:uppercase;font-weight:700}
+.store-cta .home-cta-silk{position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 52% 86%,#591823,#19060a 74%)}
+.store-cta .home-cta-silk img{position:absolute;inset-block:0;width:38%;height:100%;object-fit:fill}
+.store-cta .home-cta-silk img:first-child{left:0;mask-image:linear-gradient(90deg,#000 62%,transparent)}
+.store-cta .home-cta-silk img:last-child{right:0;mask-image:linear-gradient(270deg,#000 62%,transparent)}
+.store-footer{background:#f7f1e9;color:#2c201d;text-align:left;padding:0;border-top:1px solid #b4986240}
+.store-footer .measure{width:min(90rem,calc(100% - clamp(2rem,8vw,8rem)));margin-inline:auto}
+.store-footer .head-row{display:flex;align-items:center;justify-content:space-between;gap:clamp(1rem,4vw,4rem);min-height:6rem;padding-block:1rem}
+.store-footer .brand{font:600 clamp(1.9rem,3.2vw,3.5rem)/1.04 "Cormorant Garamond",Georgia,serif;text-decoration:none;white-space:nowrap}
+.store-footer .brand small{display:block;margin-top:.6rem;font:500 clamp(.65rem,1.1vw,.83rem)/1.2 Baskerville,Georgia,serif;letter-spacing:.26em;text-transform:uppercase}
+.store-footer nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(.7rem,2.6vw,2.1rem);flex-wrap:wrap}
+.store-footer nav>a,.store-footer nav summary,.store-footer .services-panel a{display:block;padding:.35rem 0;text-decoration:none;border-bottom:1px solid transparent;cursor:pointer}
+.store-footer nav a:hover,.store-footer nav summary:hover{border-color:#987642;color:#60242e}
+.store-footer .services-nav{position:relative}.store-footer .services-nav summary{list-style:none}.store-footer .services-nav summary::-webkit-details-marker{display:none}
+.store-footer .services-nav summary::after{content:"";display:inline-block;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-.18em) rotate(45deg);width:.38em;height:.38em;margin-inline-start:.5em}
+.store-footer .services-nav[open] summary::after{transform:rotate(225deg) translateY(-.05em)}
+.store-footer .services-panel{z-index:3;position:absolute;inset-block-end:calc(100% + .25rem);inset-inline-start:0;background:#f7f1e9;border:1px solid #b49862;padding:.45rem 1rem;box-shadow:0 12px 24px #2c201d25;min-width:min(15rem,72vw)}
+@media(max-width:57rem){.store-footer .head-row{flex-wrap:wrap;gap:.75rem 1.2rem}.store-footer nav{width:100%;justify-content:flex-start}}
+@media(max-width:39rem){.store-cta .home-cta-silk img{width:32%}}
+@media(max-width:22rem){.store-footer .brand{white-space:normal}}
+
+
+.polley-review .store-site-head .btn{font-weight:400;border-radius:0}
+.polley-review .store-footer nav{font-family:var(--review-edit);margin:0}
+.polley-review .store-footer .brand{color:var(--coffee)}
+.polley-review .store-footer a:focus-visible,.polley-review .store-footer summary:focus-visible{outline:3px solid var(--wine);outline-offset:3px}
+.polley-review .store-cta h2{font-family:var(--review-display);line-height:1.1}
+.polley-review .store-cta .btn-outline{display:inline-block;text-decoration:none;line-height:1.45;text-align:center}
+.polley-review .store-cta a:focus-visible{outline-color:white}
+.polley-review main.wrap{width:var(--review-width)}
+.polley-review .review-hero{padding-block:clamp(2.25rem,6vw,5.4rem);gap:clamp(1.5rem,4vw,4rem);align-items:center}
+.polley-review .review-hero h1,.polley-review .bio h1{font:600 clamp(2.9rem,6.3vw,6.1rem)/.99 var(--review-display);letter-spacing:-.025em;margin:.22em 0 .28em;overflow-wrap:break-word}
+.polley-review .review-hero h1 em{display:block;color:var(--wine)}
+.polley-review main .review-kicker,.polley-review .bio>.eyebrow{font:600 .83rem/1.35 var(--review-edit);letter-spacing:.19em;text-transform:uppercase;color:var(--wine)}
+.polley-review .review-hero .lead{max-width:35rem;margin-block:.75rem;color:#57423b}
+.polley-review .review-framed{position:relative;isolation:isolate;min-width:0;background:#39141f;color:#fff3e8;padding:clamp(1.8rem,4vw,3.4rem);border:1px solid #9d8051;box-shadow:0 12px 30px #2c201d22}
+.polley-review .review-framed::before,.polley-review .review-framed::after{position:absolute;content:"";pointer-events:none}
+.polley-review .review-framed::before{z-index:-1;inset:0;background:linear-gradient(#30111bd1,#3b151ddb),url("/assets/polley/silk-right.webp") center/cover no-repeat}
+.polley-review .review-framed::after{inset:.55rem;border:1px solid #dbb58785}
+.polley-review .review-framed .review-kicker{color:#efd1aa}
+.polley-review .review-framed h2,.polley-review .review-framed strong{font:600 clamp(1.75rem,3.1vw,2.8rem)/1.1 var(--review-display);margin:.25em 0}
+.polley-review .review-framed ul{display:grid;gap:.65rem;padding:0;list-style:none;margin:1.2rem 0 0}
+.polley-review .review-framed a{display:block;padding:.45rem 0;border-top:1px solid #cfa27772;color:#fff2e8;text-underline-offset:.24em}
+.polley-review .review-framed a span{font-size:.72rem;letter-spacing:.13em;margin-right:.8rem;color:#efd1aa}
+.polley-review .review-framed a:focus-visible{outline:2px solid #efd1aa;outline-offset:3px}
+.polley-review .review-section-title{display:flex;gap:clamp(.8rem,3vw,2rem);align-items:center;justify-content:center;text-align:center;color:var(--wine);font:italic 600 clamp(1.85rem,4.2vw,3.6rem)/1.1 var(--review-display);margin:0 0 clamp(1.15rem,3vw,2rem)}
+.polley-review .review-section-title::before,.polley-review .review-section-title::after{content:"";height:1px;background:var(--review-rule);flex:1}
+.polley-review .sample-note{font-size:.85rem;color:#57423b;text-align:center;margin:clamp(1.7rem,4vw,3rem) 0}
+.review-flyers .review-hero{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,.84fr);background:none;overflow:visible}
+.review-flyers .gallery figure,.review-conventions .cards article{border:1px solid #b99e77;border-radius:0;background:#fff9f1;box-shadow:0 0 0 3px var(--review-paper),0 0 0 4px #ddc9af,0 7px 18px #30231f0c}
+.review-flyers .gallery{gap:clamp(1.4rem,4vw,3.3rem)}
+.review-flyers .gallery figure{scroll-margin-top:1.25rem}
+.review-flyers .gallery .poster{border-radius:0}
+.review-flyers .caption h3,.review-conventions main h3{font-family:var(--review-display);font-weight:600}
+.review-conventions .section{border-color:#b4986260}
+.review-conventions .case h2,.review-about .contact h2{font-family:var(--review-display)}
+.review-conventions .case .sheet{border-top-color:var(--review-rule);background:#fff9f1}
+.review-conventions .handoff{overflow-wrap:break-word}
+.review-about .biography{padding-block:clamp(2.4rem,6vw,5.4rem)}
+.review-about .portrait{padding:clamp(.65rem,1.75vw,1.4rem);border:1px solid #b99e77;background:#fff8ef;box-shadow:0 0 0 4px var(--review-paper),0 0 0 5px #ddc9af}
+.review-about .portrait figcaption span,.review-about .bio-subtitle,.review-about .bio h1 em{color:var(--wine)}
+.review-about .bio-quote{font-family:var(--review-display)}
+.review-about .bio-quote{padding:.9rem 0;border-block:1px solid #b4986270}
+.review-about .contact{border-top:1px solid #b4986270;margin-bottom:1.1rem}
+@media(max-width:48rem){.review-flyers .review-hero,.review-conventions .review-hero{grid-template-columns:minmax(0,1fr)}.review-conventions .cards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:39rem){.review-flyers .gallery{grid-template-columns:minmax(0,1fr)}.review-about .portrait img{width:100%;max-width:none}}
