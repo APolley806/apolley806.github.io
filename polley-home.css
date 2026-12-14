@@ -7,10 +7,15 @@
 .home .intro h1 em{font-weight:600;font-style:italic}
 .home .intro-art{background-image:url("assets/polley/home-laptop.webp");background-size:cover;background-position:center}
 
-/* Match the main service cards without moving the two links out of their own row. */
-.home .secondary-service-cards{grid-template-columns:repeat(2,minmax(0,1fr));max-width:calc((100% - clamp(1rem,2.6vw,2.5rem)) * 2 / 3 + clamp(1rem,2.6vw,2.5rem) / 3);margin:1.15rem auto 0}
+/* Stagger both cards exactly under the gaps in the three-card row above. */
+.home .secondary-service-cards{grid-template-columns:repeat(6,minmax(0,1fr));max-width:none;margin:1.15rem 0 0}
+.home .secondary-service-cards>article:first-child{grid-column:2/span 2}
+.home .secondary-service-cards>article:last-child{grid-column:4/span 2}
 .home .secondary-service-cards .service-art{object-fit:cover}
-@media(max-width:39rem){.home .secondary-service-cards{grid-template-columns:minmax(0,1fr);max-width:none;margin-top:2rem}}
+@media(max-width:39rem){
+ .home .secondary-service-cards{grid-template-columns:minmax(0,1fr);margin-top:2rem}
+ .home .secondary-service-cards>article:first-child,.home .secondary-service-cards>article:last-child{grid-column:1}
+}
 
 /* Keep the laptop art out of the headline column at every browser width. */
 .home .intro{grid-template-columns:minmax(0,53fr) minmax(0,47fr);isolation:isolate}
